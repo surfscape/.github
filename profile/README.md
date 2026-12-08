@@ -2,7 +2,7 @@
 
 # SurfScape
 
-<p align="center"><b><a href="https://surfscape.eu/">Website</a></b> ~ <b><a href="https://fosstodon.org/@surfscape">Fediverse</a></b> ~ <b><a href="https://bsky.app/profile/surfscape.eu">Bluesky</a></b> ~ <b><a href="https://www.instagram.com/surfscape.eu/">Instagram</a></b></p>
+<p align="center"><b><a href="https://surfscape.eu/">Website</a></b> ~ <b><a href="https://fosstodon.org/@surfscape">Fediverse</a></b> ~ <b><a href="https://bsky.app/profile/surfscape.eu">Bluesky</a></b></p>
 
 SurfScape is a collective that develops ethical software and services with focus on user choice, privacy, and minimalism.
 
